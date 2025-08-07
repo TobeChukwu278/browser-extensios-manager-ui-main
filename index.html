@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <link rel="stylesheet" href="style.css">
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <main>
+    <header>
+      <!-- <h3>Extensions</h3> -->
+      <!-- header logo -->
+      <div class="logo">
+        <img src="./assets/images/logo.svg" alt="logo">
+      </div>
+
+      <!-- theme toogle -->
+      <div class="themeToggle">
+        <button id="themeToggle" aria-label="Toggle theme">
+          <img class="lightIcon" src="./assets/images/icon-sun.svg" alt="">
+          <img class="darkIcon" src="./assets/images/icon-moon.svg" alt="">
+        </button>
+      </div>
+    </header>
+
+    <nav>
+      <h1>Extensions List</h1>
+
+      <ul class="filterButtons">
+        <li><button data-filter="all">All</button></li>
+        <li><button data-filter="active">Active</button></li>
+        <li><button data-filter="inactive">Inactive</button></li>
+      </ul>
+
+    </nav>
+
+    <div id="extensionList"></div>
+
+  </main>
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">TøBé ÇĥůĶwû</a>.
+  </div>
+
+</body>
+
+</html>
